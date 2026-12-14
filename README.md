@@ -1,51 +1,34 @@
-# Bangla Phonetic Converter — Easy CV BD | বাংলা ফনেটিক কনভার্টার
+# Avro Phonetic to Bijoy Converter — অভ্র থেকে বিজয় (SutonnyMJ)
 
-**Bangla to phonetic converter online for Bangladesh.** Convert Bangla text to phonetic/English-letter typing (and back where supported) with the Easy CV BD tool in your browser, then copy and use anywhere. Public demo/SEO guide only, README only, no source code.
+অফিসের কাজে এখনো অনেক জায়গায় **Bijoy (SutonnyMJ)** ফন্টে বাংলা লাগে, অথচ টাইপ করা সহজ **Avro phonetic**-এ। Easy CV BD-এর এই টুলে বাংলিশে টাইপ করলেই স্ক্রিনে সরাসরি বাংলা দেখা যায়, আর কপি হয় বিজয় ফরম্যাটে — MS Word বা Excel-এ পেস্ট করে SutonnyMJ ফন্ট বেছে নিলেই কাজ শেষ।
 
-**বাংলাদেশের জন্য অনলাইন বাংলা ফনেটিক কনভার্টার।** Easy CV BD টুল দিয়ে ব্রাউজারেই বাংলা লেখা ফনেটিক/ইংরেজি অক্ষরের টাইপিংয়ে রূপান্তর করে কপি করে যেকোনো জায়গায় ব্যবহার করুন। শুধু পাবলিক ডেমো/SEO গাইড, শুধু README, কোনো সোর্স কোড নেই।
+👉 **[অভ্র থেকে বিজয় রূপান্তর করুন](https://easycvbd.com/tools/bangla_to_phonetic.php)**
 
-## Live tool / লাইভ টুল
+## যেভাবে কাজ করে
 
-👉 https://easycvbd.com/tools/bangla_to_phonetic.php
+- **Phonetic টাইপিং** — `ami banglay gaan gai` লিখলেই ‘আমি বাংলায় গান গাই’ আকারে দেখা যায়
+- **Live বাংলা preview** — টাইপ করার সঙ্গে সঙ্গে বাংলা রূপ চোখে দেখা যায়, ভুল থাকলে তখনই শোধরানো যায়
+- **এক ক্লিকে কপি** — ‘Word/Excel এর জন্য কপি করুন’ বাটনে কপি করে ডকুমেন্টে পেস্ট করুন
+- **SutonnyMJ ফন্টে সেট করুন** — পেস্টের পর ফন্ট বেছে নিলেই বিজয় লেখা ঠিকমতো দেখাবে
 
-All tools / সব টুল: https://easycvbd.com/tools.php | Main site / মূল সাইট: https://easycvbd.com/
+## কোথায় কাজে লাগে
 
-## Features (English)
+সরকারি অফিসের চিঠি, বিজয় ফন্টে তৈরি পুরোনো ডকুমেন্ট হালনাগাদ, Excel-এর তালিকা ও Word-এর প্রতিবেদন — যেখানে বিজয় ফরম্যাট বাধ্যতামূলক, সেখানেই এই **Avro to Bijoy converter** সময় বাঁচায়।
 
-- Bangla ↔ phonetic text conversion
-- Copy-ready output for chat, forms, social media
-- No install, works in browser
-- Mobile and computer friendly
+## কীভাবে ব্যবহার করবেন
 
-## ফিচারসমূহ (বাংলা)
+1. বক্সে বাংলিশে (phonetic) লিখুন।
+2. বাংলা preview যাচাই করুন।
+3. কপি করে Word/Excel-এ পেস্ট করে SutonnyMJ ফন্ট সিলেক্ট করুন।
 
-- বাংলা ↔ ফনেটিক টেক্সট রূপান্তর
-- চ্যাট, ফরম, সোশ্যাল মিডিয়ার জন্য কপি-রেডি আউটপুট
-- ইনস্টল ছাড়া ব্রাউজারেই চলে
-- মোবাইল ও কম্পিউটারে চলে
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**কপি করার পর লেখা ভেঙে দেখালে?**
+ডকুমেন্টে ফন্ট SutonnyMJ করা হয়েছে কিনা যাচাই করুন।
 
-1. Open the live tool. / লাইভ টুল খুলুন।
-2. Paste/type your Bangla text. / বাংলা লেখা পেস্ট/টাইপ করুন।
-3. Convert and copy the result. / রূপান্তর করে ফলাফল কপি করুন।
+**বাংলা টাইপিং অনুশীলনও করা যাবে?**
+হ্যাঁ, [Typing Test](https://easycvbd.com/tools/typing-test.php) দিয়ে গতি যাচাই করুন।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-bangla phonetic converter, bangla to phonetic, বাংলা ফনেটিক কনভার্টার, বাংলা থেকে ইংরেজি টাইপিং, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Free to start?** Yes, in the browser.
-**Install needed?** No.
-**Source code?** No, README-only demo.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**ফ্রি শুরু করা যাবে কি?** হ্যাঁ, ব্রাউজারেই।
-**ইনস্টল লাগবে কি?** না।
-**সোর্স কোড আছে কি?** না, শুধু README ডেমো।
+*Easy CV BD — বাংলা টুলস, CV ও career সেবা: [easycvbd.com](https://easycvbd.com/)*
